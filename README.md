@@ -55,3 +55,7 @@ then run `./gradlew assembleRelease`.
   `com.google.android.gms:play-services-mlkit-text-recognition`, which downloads the model on first use.
 - Times don't include service time at each stop, delivery time windows, or vehicle capacity.
   Those need a VRP solver (e.g. Google OR-Tools) rather than a TSP.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
